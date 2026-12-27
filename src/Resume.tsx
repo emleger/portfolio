@@ -7,7 +7,7 @@ function Resume() {
 
     const [markdownContent, setMarkdownContent] = useState("");
     useEffect(() => {
-        fetch('../public/resume.md?raw')
+        fetch('/resume.md?raw')
         .then((response) => response.text())
         .then((text) => setMarkdownContent(text));
     }, []);
